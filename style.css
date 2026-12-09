@@ -19,3 +19,6 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 summary{font-weight:650;cursor:pointer}
 details p{margin:10px 0 2px}
 footer{margin-top:48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+h3{font-size:17px;margin:20px 0 4px}
+ul{padding-left:22px}
+li{margin:4px 0}
